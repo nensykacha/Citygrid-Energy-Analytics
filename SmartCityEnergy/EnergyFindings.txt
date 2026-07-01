@@ -1,0 +1,20 @@
+Zone Inefficiency: 
+The 'Central' zone records the highest energy consumption, yet it experiences the most frequent power outages, identifying it as the city’s primary energy-inefficient hotspot.
+
+Consumer Dominance: 
+Industrial consumers are the largest energy users, accounting for over 50% of the total city-wide consumption, which suggests a need for targeted industrial energy-saving policies.
+
+Peak Usage Correlation: 
+There is a strong correlation between weekday business hours (9:00 AM – 6:00 PM) and peak usage spikes, indicating that grid pressure is highest during standard working hours.
+
+Grid Reliability Issues: 
+Specific pockets in the 'North' and 'Central' zones report inconsistent supply, with outage frequency increasing during peak load hours, signaling urgent grid infrastructure requirements.
+
+Weekend Efficiency: 
+Energy usage patterns show a significant drop on weekends, which provides an ideal opportunity for conducting preventive maintenance and grid repairs without impacting peak-time operations.
+
+Tariff-Usage Sensitivity: 
+Data analysis suggests that consumers do not significantly reduce consumption during high tariff rates, indicating a lack of flexible energy-use habits among the current user base.
+
+Sustainable Strategy Recommendation: 
+Implementing smart-meter alerts during peak load periods could help reduce overall system strain and lower the frequency of unplanned power outages.
