@@ -1,4 +1,4 @@
-# 🏙️ CityGrid: Smart City Energy Efficiency Analysis
+# CityGrid: Smart City Energy Efficiency Analysis
 
 ## 💼 Business Case Study
 This project is a comprehensive data analysis of urban energy consumption patterns for a smart city. The objective is to identify energy hotspots, consumer inefficiencies, and grid reliability issues to drive data-driven decision-making for sustainable energy management. 🚀
